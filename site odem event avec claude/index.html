@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="format-detection" content="telephone=no">
-<title>ODEM EVENT — Séjours casher haut de gamme en famille</title>
-<meta name="description" content="ODEM EVENT organise des séjours casher haut de gamme pour familles : Pessah en Europe, vacances d'été, classes de neige, séjour ski casher et hôtels sélectionnés. Infos : 07 66 03 63 80.">
+<title>ODEM EVENT | Séjours et clubs cacher haut de gamme</title>
+<meta name="description" content="Découvrez les séjours et clubs cacher ODEM EVENT : hôtels sélectionnés, restauration casher, clubs enfants, ski et Pessa'h en Europe.">
 <meta name="theme-color" content="#C9A84C">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
@@ -138,7 +138,7 @@ nav.scrolled{background:rgba(10,10,10,0.97);backdrop-filter:blur(20px);border-bo
 .nav-logo-mark{width:44px;height:44px;border:2px solid rgba(201,168,76,0.8);border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.4);backdrop-filter:blur(4px);}
 .nav-logo-name{font-family:'Cinzel',serif;font-size:1rem;letter-spacing:0.3em;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,0.8);}
 .nav-logo-name span{color:var(--gold);}
-.nav-links{display:flex;gap:2rem;list-style:none;align-items:center;}
+.nav-links{display:flex;gap:1.25rem;list-style:none;align-items:center;}
 .nav-links a{color:rgba(255,255,255,0.85);text-decoration:none;font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;transition:color 0.3s;text-shadow:0 1px 4px rgba(0,0,0,0.6);}
 .nav-links a:hover{color:var(--gold);}
 .nav-cta{border:1px solid var(--gold);color:var(--gold)!important;padding:0.45rem 1.2rem;text-shadow:none!important;}
@@ -210,6 +210,7 @@ nav.scrolled{background:rgba(10,10,10,0.97);backdrop-filter:blur(20px);border-bo
 .upcoming-card{display:block;text-decoration:none;transition:transform 0.35s ease;}
 .upcoming-card:hover{transform:translateY(-6px);}
 .upcoming-card img{display:block;width:100%;height:auto;border:1px solid rgba(201,168,76,0.32);box-shadow:0 20px 55px rgba(0,0,0,0.14);background:#fff;}
+.upcoming-name{display:block;margin-top:1rem;font-size:.65rem;line-height:1.55;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-d);font-weight:600;}
 
 /* 3 TYPES */
 #types{padding:6rem 2rem;max-width:1200px;margin:0 auto;}
@@ -236,11 +237,11 @@ nav.scrolled{background:rgba(10,10,10,0.97);backdrop-filter:blur(20px);border-bo
 .type-link::after{content:'→';}
 
 /* REFERENCEMENT */
-#seo-content{background:var(--blanc);padding:0 2rem 5.5rem;}
+#a-propos{background:var(--blanc);padding:0 2rem 5.5rem;}
 .seo-content-inner{max-width:980px;margin:0 auto;border-top:1px solid rgba(201,168,76,0.28);padding-top:3rem;}
 .seo-lead{font-family:'Cormorant Garamond',serif;font-size:clamp(1.55rem,3vw,2.2rem);font-weight:300;line-height:1.25;color:var(--noir);max-width:760px;margin:0 auto 2.2rem;text-align:center;}
 .seo-lead em{font-style:italic;color:var(--gold-d);}
-.seo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;}
+.seo-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem;}
 .seo-item{border-left:1px solid rgba(201,168,76,0.35);padding-left:1.2rem;}
 .seo-item h3{font-family:'Cinzel',serif;font-size:0.72rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--noir);margin-bottom:0.7rem;}
 .seo-item h3 a{color:inherit;text-decoration:none;}
@@ -358,7 +359,7 @@ nav.scrolled{background:rgba(10,10,10,0.97);backdrop-filter:blur(20px);border-bo
   .upcoming-grid{grid-template-columns:1fr;gap:2rem;max-width:360px;margin:0 auto;}
   .types-grid{grid-template-columns:1fr;}
   .type-card{height:300px;border-radius:16px;}
-  #seo-content{padding:0 1.2rem 3.5rem;}
+  #a-propos{padding:0 1.2rem 3.5rem;}
   .seo-grid{grid-template-columns:1fr;gap:1.4rem;}
   .seo-item{padding-left:1rem;}
   .chiffres-inner{grid-template-columns:1fr 1fr;}
@@ -389,10 +390,12 @@ nav.scrolled{background:rgba(10,10,10,0.97);backdrop-filter:blur(20px);border-bo
   </a>
   <div class="nav-right">
     <ul class="nav-links">
-      <li><a href="/sejour-casher">Séjours casher</a></li>
-      <li><a href="/portfolio" id="nav-port">Portfolio</a></li>
-      <li><a href="/classes-de-neige" id="nav-neige">Classes de neige</a></li>
-      <li><a href="#avis" id="nav-avis">Avis</a></li>
+      <li><a href="/">Accueil</a></li>
+      <li><a href="/sejour-casher">Séjours cacher</a></li>
+      <li><a href="/club-cacher">Club cacher</a></li>
+      <li><a href="#upcoming">Prochains séjours</a></li>
+      <li><a href="/portfolio" id="nav-port">Nos anciens séjours</a></li>
+      <li><a href="/a-propos">À propos</a></li>
       <li><a href="#contact" class="nav-cta" id="nav-cta">Réserver</a></li>
     </ul>
     <div class="lang-select">
@@ -409,10 +412,12 @@ nav.scrolled{background:rgba(10,10,10,0.97);backdrop-filter:blur(20px);border-bo
 
 <div class="mobile-menu" id="mobileMenu">
   <button class="mobile-close" onclick="toggleMenu()">✕</button>
-  <a href="/sejour-casher" onclick="toggleMenu()">Séjours casher</a>
-  <a href="/portfolio" onclick="toggleMenu()">Portfolio</a>
-  <a href="/classes-de-neige" onclick="toggleMenu()">Classes de neige</a>
-  <a href="#avis" onclick="toggleMenu()">Avis</a>
+  <a href="/" onclick="toggleMenu()">Accueil</a>
+  <a href="/sejour-casher" onclick="toggleMenu()">Séjours cacher</a>
+  <a href="/club-cacher" onclick="toggleMenu()">Club cacher</a>
+  <a href="#upcoming" onclick="toggleMenu()">Prochains séjours</a>
+  <a href="/portfolio" onclick="toggleMenu()">Nos anciens séjours</a>
+  <a href="/a-propos" onclick="toggleMenu()">À propos</a>
   <a href="#contact" onclick="toggleMenu()">Réserver</a>
   <select onchange="setLang(this.value);toggleMenu();" style="margin-top:1rem;background:#222;border:1px solid rgba(201,168,76,0.4);color:#fff;padding:0.5rem 1rem;font-size:0.7rem;font-family:'Montserrat',sans-serif;cursor:pointer;outline:none;">
     <option value="fr">🇫🇷 Français</option>
@@ -427,17 +432,17 @@ nav.scrolled{background:rgba(10,10,10,0.97);backdrop-filter:blur(20px);border-bo
   <div class="hero-content">
     <div class="hero-logo">
       <img src="logo-odem.png" alt="ODEM EVENT" style="height:110px;width:auto;margin-bottom:0.6rem;">
-      <div class="hero-logo-sub" id="h-tag">Séjours d'exception</div>
+      <div class="hero-logo-sub" id="h-tag">L'art de voyager ensemble</div>
     </div>
     <div class="hero-divider"><div class="hero-diamond"></div></div>
     <h1 class="hero-title">
-      <span id="h-t1">L'art de voyager</span><br>
-      <em id="h-t2">ensemble</em>
+      <span id="h-t1">Séjours et clubs cacher</span><br>
+      <em id="h-t2">haut de gamme en famille</em>
     </h1>
-    <p class="hero-sub" id="h-sub">Pessah casher en Europe · Vacances d'été · Séjours ski & classes de neige</p>
+    <p class="hero-sub" id="h-sub">ODEM EVENT organise des séjours et clubs cacher haut de gamme pour les familles : Pessa'h en Europe, vacances d'été, séjours ski casher et classes de neige.</p>
 
     <div class="hero-btns">
-      <a href="/portfolio" class="btn-gold" id="h-b1">Découvrir nos séjours</a>
+      <a href="#upcoming" class="btn-gold" id="h-b1">Voir les prochains séjours</a>
       <a href="#contact" class="btn-white" id="h-b2">Nous contacter</a>
     </div>
   </div>
@@ -465,9 +470,11 @@ nav.scrolled{background:rgba(10,10,10,0.97);backdrop-filter:blur(20px);border-bo
     <div class="upcoming-grid">
       <a class="upcoming-card" href="sejour-2-alpes-2027/" aria-label="Découvrir le séjour hiver 2027 aux 2 Alpes">
         <img src="affiches/affiche-2-alpes-2027.jpg" alt="Séjour aux 2 Alpes du 21 au 28 février 2027">
+        <span class="upcoming-name">Découvrir le séjour ski casher aux 2 Alpes 2027</span>
       </a>
       <a class="upcoming-card" href="sejour-pessah-athenes-2027/" aria-label="Découvrir le séjour Pessa'h 2027 à Athènes">
         <img src="affiches/affiche-pessah-athenes-2027.jpg" alt="Séjour Pessa'h à Athènes du 20 avril au 2 mai 2027" loading="lazy">
+        <span class="upcoming-name">Découvrir le séjour Pessa'h 2027 à Athènes</span>
       </a>
     </div>
   </div>
@@ -481,7 +488,7 @@ nav.scrolled{background:rgba(10,10,10,0.97);backdrop-filter:blur(20px);border-bo
     <h2 class="sec-title" id="tp-title">Nos <em>séjours</em></h2>
   </div>
   <div class="types-grid">
-    <a class="type-card reveal d1" href="/portfolio?type=pessah">
+    <a class="type-card reveal d1" href="/sejour-pessah-athenes-2027/">
       <div class="type-bg" style="background-image:url('photos/pessah-athenes-2027/isla-brown-nuit.jpg');background-position:center 55%;"></div>
       <div class="type-ov"></div>
       <div class="type-body">
@@ -489,18 +496,18 @@ nav.scrolled{background:rgba(10,10,10,0.97);backdrop-filter:blur(20px);border-bo
         <div class="type-line"></div>
         <div class="type-name">Séjours<br>Pessah</div>
         <div class="type-dest" id="td1">Espagne · Chypre · Grèce · Crète · Athènes</div>
-        <span class="type-link" id="tl1">Voir les séjours</span>
+        <span class="type-link" id="tl1">Découvrir Pessa'h 2027 à Athènes</span>
       </div>
     </a>
-    <a class="type-card reveal d2" href="/portfolio?type=ete">
+    <a class="type-card reveal d2" href="/club-cacher">
       <div class="type-bg" style="background-image:url('fond-tignes.jpg');"></div>
       <div class="type-ov"></div>
       <div class="type-body">
-        <div class="type-tag" id="tt2">Été en montagne</div>
+        <div class="type-tag" id="tt2">Vacances en hôtel-club</div>
         <div class="type-line"></div>
-        <div class="type-name">Séjours<br>d'été</div>
-        <div class="type-dest" id="td2">Tignes · Les Arcs 2000</div>
-        <span class="type-link" id="tl2">Voir les séjours</span>
+        <div class="type-name">Clubs<br>cacher</div>
+        <div class="type-dest" id="td2">Activités · animations · clubs enfants</div>
+        <span class="type-link" id="tl2">Découvrir nos clubs cacher</span>
       </div>
     </a>
     <a class="type-card reveal d3" href="sejour-2-alpes-2027/">
@@ -511,7 +518,7 @@ nav.scrolled{background:rgba(10,10,10,0.97);backdrop-filter:blur(20px);border-bo
         <div class="type-line"></div>
         <div class="type-name">Séjours<br>d'hiver</div>
         <div class="type-dest" id="td4">Les 2 Alpes · Février 2027</div>
-        <span class="type-link" id="tl4">Voir le séjour</span>
+        <span class="type-link" id="tl4">Découvrir le séjour ski casher aux 2 Alpes 2027</span>
       </div>
     </a>
     <a class="type-card reveal d3" href="/classes-de-neige">
@@ -522,14 +529,14 @@ nav.scrolled{background:rgba(10,10,10,0.97);backdrop-filter:blur(20px);border-bo
         <div class="type-line"></div>
         <div class="type-name">Classes<br>de neige</div>
         <div class="type-dest" id="td3">Tignes · Les Arcs 2000</div>
-        <span class="type-link" id="tl3">En savoir plus</span>
+        <span class="type-link" id="tl3">Découvrir nos classes de neige casher</span>
       </div>
     </a>
   </div>
 </section>
 
 <!-- CONTENU REFERENCEMENT -->
-<section id="seo-content" aria-label="Séjours casher ODEM EVENT">
+<section id="a-propos" aria-label="À propos des séjours cacher ODEM EVENT">
   <div class="seo-content-inner reveal">
     <p class="seo-lead">ODEM EVENT accompagne les familles dans l'organisation de <em>séjours casher haut de gamme</em>, avec des destinations sélectionnées, une restauration soignée et une présence attentive tout au long du voyage.</p>
     <div class="seo-grid">
@@ -542,11 +549,16 @@ nav.scrolled{background:rgba(10,10,10,0.97);backdrop-filter:blur(20px);border-bo
         <p>Des vacances casher d'été et d'hiver pensées pour les parents, les enfants et les groupes qui recherchent une ambiance conviviale.</p>
       </div>
       <div class="seo-item">
+        <h3><a href="/club-cacher">Club cacher en famille</a></h3>
+        <p>Des vacances en hôtel-club avec restauration casher, activités, animations et services pour les enfants selon chaque programme.</p>
+      </div>
+      <div class="seo-item">
         <h3><a href="/sejour-2-alpes-2027/">Ski casher & neige</a></h3>
         <p>Des séjours ski casher et classes de neige avec hébergement, restauration, accompagnement et organisation sur place.</p>
       </div>
     </div>
   </div>
+  <div style="text-align:center;margin-top:2rem;"><a href="/conseils/" style="color:var(--gold-d);font-size:.65rem;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;">Consulter les conseils pour préparer un séjour cacher →</a></div>
 </section>
 
 <!-- CHIFFRES -->
@@ -923,22 +935,44 @@ const tr={
   en:{'h-tag':'Exceptional trips since 2023','h-t1':'The art of traveling','h-t2':'together','h-sub':'Passover in Europe · Summer trips · Snow classes','ht-label':'Next trip','ht-txt':'Destination being selected — Summer 2026','h-b1':'Discover our trips','h-b2':'Contact us','h-scroll':'Discover','winter-label':'Our next winter stay 2027','winter-cta':'View stay','nav-port':'Portfolio','nav-neige':'Snow classes','nav-avis':'Reviews','nav-cta':'Book','tp-label':'What we organise','tp-title':'Our <em>trips</em>','tt1':'Passover in Europe','td1':'Spain · Cyprus · Greece · Crete','tl1':'View trips','tt2':'Summer in the mountains','td2':'Tignes · Les Arcs 2000','tl2':'View trips','tt3':'Groups & schools','td3':'Tignes · Les Arcs 2000','tl3':'Learn more','tt4':'Ski holidays','td4':'Les 2 Alpes · February 2027','tl4':'View stay','c1':'Trips organised','c2':'Families accompanied','c3':'Countries visited','c4':'Partner hotels','av-label':'What they say','av-title':'Reviews from our <em>families</em>','av1':'This Passover was truly exceptional. Words cannot express my gratitude. Thank you both for everything you do — it was incredible.','av2':'Thank you for welcoming us like family. Always a kind word, constant attention — a trip we will never forget. See you soon!','av3':'This trip was more than wonderful! You were attentive to everyone, present at every moment. You answered our every request. Thank you — it was incredible!','av4':'I who did not want to leave Israel for Passover was not disappointed. Magical family reunion, zero false notes. You made unforgettable moments. Long live ODEM!','av5':'A truly unforgettable, family-friendly trip. Excellent food in abundance, Shabbat songs, Torah classes... We truly appreciated every moment.','av6':'Everything was magnificent, from the overall organisation to the smallest details, and above all your smile at every moment despite the fatigue. We wish you many more events like this!','av7':'Every detail was handled personally — impeccable on both the material and spiritual level. The Rabbi, the atmosphere, everything was wonderful. You truly filled our hearts.','av8':'David and Osnat were remarkable throughout. The food, from appetiser to dinner, was delicious and plentiful. Our friends in other organisations ended up joining us! Highly recommended.','av9':'A thousand thanks for this extraordinary Passover. Words cannot express my gratitude. Thank you and Menahem for everything — may Hashem open doors for you and send you joy and happiness.','f-label':'Be informed first','f-title':'Next <em>trip</em>','f-desc':'Receive the next dates before public opening.','fl1':'First name','fl2':'Last name','fl3':'Email','fl4':'Phone','fl5':'Desired trip','fl6':'Number of people','fl7':'Message (optional)','fl8':'I agree that my data will be used to process my request and inform me about upcoming ODEM EVENT trips.','f-sub':'Be informed first →','ft-col':'Trips','ft-tag':'Exceptional trips since 2023'}
 };
 Object.assign(tr.fr,{
+  'h-tag':'L\'art de voyager ensemble',
+  'h-t1':'Séjours et clubs cacher',
+  'h-t2':'haut de gamme en famille',
+  'h-sub':'ODEM EVENT organise des séjours et clubs cacher haut de gamme pour les familles : Pessa\'h en Europe, vacances d\'été, séjours ski casher et classes de neige.',
+  'h-b1':'Voir les prochains séjours',
   'upcoming-title':'Nos prochains <em>séjours</em>',
   'pessah-kicker':'Nouveau · Printemps 2027',
   'pessah-title':'Pessa’h à Athènes',
   'pessah-date':'Du 20 avril au 2 mai 2027',
   'pessah-cta':'Découvrir le séjour →',
   'td1':'Espagne · Chypre · Grèce · Crète · Athènes',
-  'tl1':'Voir les séjours'
+  'tl1':'Découvrir Pessa\'h 2027 à Athènes',
+  'tt2':'Vacances en hôtel-club',
+  'td2':'Activités · animations · clubs enfants',
+  'tl2':'Découvrir nos clubs cacher',
+  'tl3':'Découvrir nos classes de neige casher',
+  'tl4':'Découvrir le séjour ski casher aux 2 Alpes 2027',
+  'nav-port':'Nos anciens séjours'
 });
 Object.assign(tr.en,{
+  'h-tag':'The art of travelling together',
+  'h-t1':'Premium kosher trips and clubs',
+  'h-t2':'for the whole family',
+  'h-sub':'ODEM EVENT organises premium kosher family trips and clubs: Passover in Europe, summer holidays, kosher ski trips and school snow trips.',
+  'h-b1':'View upcoming trips',
   'upcoming-title':'Our upcoming <em>trips</em>',
   'pessah-kicker':'New · Spring 2027',
   'pessah-title':'Passover in Athens',
   'pessah-date':'20 April to 2 May 2027',
   'pessah-cta':'Discover the stay →',
   'td1':'Spain · Cyprus · Greece · Crete · Athens',
-  'tl1':'View trips'
+  'tl1':'Discover Passover 2027 in Athens',
+  'tt2':'Hotel-club holidays',
+  'td2':'Activities · entertainment · kids clubs',
+  'tl2':'Discover our kosher clubs',
+  'tl3':'Discover our kosher school snow trips',
+  'tl4':'Discover the 2027 kosher ski trip to Les 2 Alpes',
+  'nav-port':'Previous trips'
 });
 function setLang(l){
   if(!tr[l])return;

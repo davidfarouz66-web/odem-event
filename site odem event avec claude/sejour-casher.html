@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="format-detection" content="telephone=no">
-<title>Séjour casher en famille, Pessa'h et vacances — ODEM EVENT</title>
+<title>Séjour cacher et vacances casher en famille | ODEM EVENT</title>
 <meta name="description" content="Trouvez votre séjour casher en famille avec ODEM EVENT : vacances de Pessa'h, été, ski, hôtels sélectionnés, restauration casher et clubs enfants.">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#C9A84C">
@@ -53,6 +53,16 @@
 </script>
 <script type="application/ld+json">
 {
+  "@context":"https://schema.org",
+  "@type":"BreadcrumbList",
+  "itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Accueil","item":"https://odemevent.fr/"},
+    {"@type":"ListItem","position":2,"name":"Séjours cacher","item":"https://odemevent.fr/sejour-casher"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
@@ -91,7 +101,7 @@ html{scroll-behavior:smooth;}
 body{font-family:'Montserrat',sans-serif;background:var(--blanc);color:var(--noir);overflow-x:hidden;}
 nav{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;justify-content:space-between;align-items:center;padding:1rem 3rem;background:rgba(10,10,10,0.95);backdrop-filter:blur(18px);border-bottom:1px solid rgba(201,168,76,0.14);}
 .nav-logo img{height:48px;width:auto;display:block;}
-.nav-links{display:flex;gap:2rem;list-style:none;align-items:center;}
+.nav-links{display:flex;gap:1.15rem;list-style:none;align-items:center;}
 .nav-links a{color:rgba(255,255,255,0.78);text-decoration:none;font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;transition:color 0.3s;}
 .nav-links a:hover,.nav-links a.active{color:var(--gold);}
 .nav-cta{border:1px solid var(--gold);color:var(--gold)!important;padding:0.45rem 1.2rem;}
@@ -102,6 +112,8 @@ nav{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;justify-conten
 .mobile-menu.open{display:flex;}
 .mobile-menu a{color:rgba(255,255,255,0.85);text-decoration:none;font-size:1.3rem;letter-spacing:0.2em;font-family:'Cormorant Garamond',serif;font-style:italic;}
 .mobile-close{position:absolute;top:1.5rem;right:1.5rem;background:none;border:none;color:#fff;font-size:1.8rem;cursor:pointer;}
+.breadcrumb{max-width:1100px;margin:0 auto;padding:1.2rem 2rem;font-size:0.67rem;color:var(--gris);}
+.breadcrumb a{color:var(--gold-d);text-decoration:none}.breadcrumb span{margin:0 .55rem;color:#aaa}
 .hero{min-height:92vh;display:flex;align-items:flex-end;position:relative;overflow:hidden;padding:7rem 5rem 5rem;background:#111;}
 .hero-bg{position:absolute;inset:0;background-image:url('fond-mer.jpg');background-size:cover;background-position:center 42%;transform:scale(1.02);}
 .hero-ov{position:absolute;inset:0;background:linear-gradient(135deg,rgba(0,0,0,0.82) 0%,rgba(0,0,0,0.28) 54%,rgba(0,0,0,0.82) 100%);}
@@ -206,9 +218,11 @@ nav{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;justify-conten
   </a>
   <ul class="nav-links">
     <li><a href="/">Accueil</a></li>
-    <li><a href="/sejour-casher" class="active">Séjours casher</a></li>
-    <li><a href="/portfolio">Nos séjours</a></li>
-    <li><a href="/classes-de-neige">Classes de neige</a></li>
+    <li><a href="/sejour-casher" class="active">Séjours cacher</a></li>
+    <li><a href="/club-cacher">Club cacher</a></li>
+    <li><a href="/#upcoming">Prochains séjours</a></li>
+    <li><a href="/portfolio">Nos anciens séjours</a></li>
+    <li><a href="/a-propos">À propos</a></li>
     <li><a href="#demande" class="nav-cta">Être rappelé</a></li>
   </ul>
   <button class="hamburger" onclick="toggleMenu()" aria-label="Menu"><span></span><span></span><span></span></button>
@@ -217,9 +231,11 @@ nav{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;justify-conten
 <div class="mobile-menu" id="mobileMenu">
   <button class="mobile-close" onclick="toggleMenu()">✕</button>
   <a href="/" onclick="toggleMenu()">Accueil</a>
-  <a href="/sejour-casher" onclick="toggleMenu()">Séjours casher</a>
-  <a href="/portfolio" onclick="toggleMenu()">Nos séjours</a>
-  <a href="/classes-de-neige" onclick="toggleMenu()">Classes de neige</a>
+  <a href="/sejour-casher" onclick="toggleMenu()">Séjours cacher</a>
+  <a href="/club-cacher" onclick="toggleMenu()">Club cacher</a>
+  <a href="/#upcoming" onclick="toggleMenu()">Prochains séjours</a>
+  <a href="/portfolio" onclick="toggleMenu()">Nos anciens séjours</a>
+  <a href="/a-propos" onclick="toggleMenu()">À propos</a>
   <a href="#demande" onclick="toggleMenu()">Être rappelé</a>
 </div>
 
@@ -228,14 +244,16 @@ nav{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;justify-conten
   <div class="hero-ov"></div>
   <div class="hero-inner">
     <div class="eyebrow">Séjours casher en famille</div>
-    <h1>Des vacances <em>casher</em><br>où tout est déjà pensé</h1>
-    <p>Choisir un séjour casher, ce n'est pas seulement trouver un hôtel avec des repas. C'est savoir où dorment les enfants, comment se passent les offices, qui gère les imprévus, si l'ambiance sera familiale, et si vous pourrez vraiment vous reposer. ODEM EVENT organise ces détails avant votre arrivée.</p>
+    <h1>Séjour <em>cacher en famille</em><br>tout est déjà pensé</h1>
+    <p>Choisir un séjour cacher ou casher en famille, ce n'est pas seulement trouver un hôtel avec des repas adaptés. C'est savoir où dorment les enfants, comment se passent les offices, qui gère les imprévus, si l'ambiance sera familiale, et si vous pourrez vraiment vous reposer. ODEM EVENT organise ces détails avant votre arrivée.</p>
     <div class="hero-actions">
       <a href="#demande" class="btn-gold">Trouver le séjour adapté</a>
-      <a href="/portfolio" class="btn-ghost">Voir nos séjours</a>
+      <a href="/#upcoming" class="btn-ghost">Voir les prochains séjours</a>
     </div>
   </div>
 </section>
+
+<div class="breadcrumb" aria-label="Fil d'Ariane"><a href="/">Accueil</a><span>›</span>Séjours cacher</div>
 
 <div class="trust-bar">
   <div class="trust-inner">
@@ -256,19 +274,19 @@ nav{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;justify-conten
         <div class="card-kicker">Pour les parents</div>
         <h3>Respirer enfin</h3>
         <p>Ne plus courir après les repas, les horaires, les enfants et les questions pratiques. Le séjour est organisé pour que les parents profitent aussi de leurs vacances.</p>
-        <a href="/portfolio">Voir les destinations</a>
+        <a href="/sejour-pessah-athenes-2027/">Découvrir le séjour Pessa'h 2027 à Athènes</a>
       </article>
       <article class="card">
         <div class="card-kicker">Pour les enfants</div>
         <h3>Des journées remplies</h3>
         <p>Selon les destinations : mini-club, activités, sorties, ski, montagne ou animations. L'idée est que les enfants se sentent en vacances, pas simplement "gardés".</p>
-        <a href="/sejour-tignes-2025">Découvrir Tignes</a>
+        <a href="/club-cacher">Découvrir nos vacances en club cacher</a>
       </article>
       <article class="card">
         <div class="card-kicker">Pour la famille</div>
         <h3>Une vraie ambiance</h3>
         <p>Des repas partagés, des moments de fête, des rencontres, une atmosphère juive chaleureuse et une équipe présente pour créer du lien tout au long du séjour.</p>
-        <a href="sejour-2-alpes-2027/">Voir Les 2 Alpes</a>
+        <a href="/sejour-2-alpes-2027/">Découvrir le séjour ski casher aux 2 Alpes 2027</a>
       </article>
     </div>
   </div>
@@ -323,6 +341,10 @@ nav{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;justify-conten
       <div class="faq-item">
         <h3>Vous hésitez entre plusieurs destinations ?</h3>
         <p>Envoyez-nous votre composition familiale, vos dates possibles et vos priorités. On vous oriente vers le séjour le plus cohérent, même si ce n'est pas forcément le plus évident au départ.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Vous voulez comparer avant de choisir ?</h3>
+        <p>Consultez notre guide pratique : <a href="/conseils/choisir-sejour-cacher-famille/">comment choisir un séjour cacher en famille</a>.</p>
       </div>
     </div>
   </div>
@@ -414,7 +436,9 @@ nav{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;justify-conten
     <div>
       <div class="footer-col-title">Navigation</div>
       <a href="/" class="footer-link">Accueil</a>
-      <a href="/portfolio" class="footer-link">Tous les séjours</a>
+      <a href="/sejour-casher" class="footer-link">Séjours cacher</a>
+      <a href="/club-cacher" class="footer-link">Club cacher</a>
+      <a href="/portfolio" class="footer-link">Nos anciens séjours</a>
       <a href="/classes-de-neige" class="footer-link">Classes de neige</a>
       <a href="/mentions-legales" class="footer-link">Mentions légales</a>
     </div>

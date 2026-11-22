@@ -50,7 +50,7 @@ nav.scrolled{background:rgba(10,10,10,0.97);backdrop-filter:blur(20px);border-bo
 .nav-logo-mark{width:38px;height:38px;border:1.5px solid rgba(201,168,76,0.6);border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);}
 .nav-logo-name{font-family:'Cinzel',serif;font-size:0.9rem;letter-spacing:0.25em;color:#fff;}
 .nav-logo-name span{color:var(--gold);}
-.nav-links{display:flex;gap:2rem;list-style:none;align-items:center;}
+.nav-links{display:flex;gap:1.15rem;list-style:none;align-items:center;}
 .nav-links a{color:rgba(255,255,255,0.7);text-decoration:none;font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;transition:color 0.3s;}
 .nav-links a:hover{color:var(--gold);}
 .nav-back{border:1px solid rgba(201,168,76,0.4);color:var(--gold)!important;padding:0.4rem 1.1rem;}
@@ -246,8 +246,11 @@ nav.scrolled{background:rgba(10,10,10,0.97);backdrop-filter:blur(20px);border-bo
   <div class="nav-right">
     <ul class="nav-links">
       <li><a href="/" id="nav-home">Accueil</a></li>
-      <li><a href="/portfolio" id="nav-port">Nos séjours</a></li>
-      <li><a href="/classes-de-neige" id="nav-neige">Classes de neige</a></li>
+      <li><a href="/sejour-casher">Séjours cacher</a></li>
+      <li><a href="/club-cacher">Club cacher</a></li>
+      <li><a href="/#upcoming">Prochains séjours</a></li>
+      <li><a href="/portfolio" id="nav-port">Nos anciens séjours</a></li>
+      <li><a href="/a-propos">À propos</a></li>
     </ul>
     <div class="lang-select">
       <select id="langSelect" onchange="setLang(this.value)">
@@ -263,8 +266,11 @@ nav.scrolled{background:rgba(10,10,10,0.97);backdrop-filter:blur(20px);border-bo
 <div class="mobile-menu" id="mobileMenu">
   <button class="mobile-close" onclick="toggleMenu()">✕</button>
   <a href="/" onclick="toggleMenu()" id="mm-home">Accueil</a>
-  <a href="/portfolio" onclick="toggleMenu()" id="mm-port">Nos séjours</a>
-  <a href="/classes-de-neige" onclick="toggleMenu()" id="mm-neige">Classes de neige</a>
+  <a href="/sejour-casher" onclick="toggleMenu()">Séjours cacher</a>
+  <a href="/club-cacher" onclick="toggleMenu()">Club cacher</a>
+  <a href="/#upcoming" onclick="toggleMenu()">Prochains séjours</a>
+  <a href="/portfolio" onclick="toggleMenu()" id="mm-port">Nos anciens séjours</a>
+  <a href="/a-propos" onclick="toggleMenu()">À propos</a>
   <select onchange="setLang(this.value);toggleMenu();" id="mm-lang" style="margin-top:1rem;background:#222;border:1px solid rgba(201,168,76,0.4);color:#fff;padding:0.5rem 1rem;font-size:0.7rem;font-family:'Montserrat',sans-serif;cursor:pointer;outline:none;">
     <option value="fr">🇫🇷 Français</option>
     <option value="en">🇬🇧 English</option>

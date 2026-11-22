@@ -26,7 +26,7 @@
   "@context": "https://schema.org",
   "@type": "TouristTrip",
   "name": "Séjour Pessa'h 2027 à Athènes",
-  "description": "Séjour Pessa'h à Athènes avec ODEM EVENT, Isla Brown Corinthia 5 étoiles, repas gastronomiques, clubs enfants, plage privée et présence du Rav David Ishay.",
+  "description": "Séjour Pessa'h à Athènes avec ODEM EVENT, Isla Brown Corinthia 5 étoiles, repas gastronomiques, clubs enfants, plage privée et cacherout sous la supervision du Rav Ephraim Cremisi.",
   "url": "https://odemevent.fr/sejour-pessah-athenes-2027/",
   "image": "https://odemevent.fr/affiches/affiche-pessah-athenes-2027.jpg",
   "provider": {
@@ -48,6 +48,9 @@
   }
 }
 </script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://odemevent.fr/"},{"@type":"ListItem","position":2,"name":"Séjours cacher","item":"https://odemevent.fr/sejour-casher"},{"@type":"ListItem","position":3,"name":"Pessa'h Athènes 2027","item":"https://odemevent.fr/sejour-pessah-athenes-2027/"}]}
+</script>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Montserrat:wght@300;400;500;600&family=Cinzel:wght@400;600&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
@@ -60,10 +63,12 @@ nav.scrolled{background:rgba(10,10,10,0.97);backdrop-filter:blur(20px);border-bo
 .nav-logo-mark{width:38px;height:38px;border:1.5px solid rgba(201,168,76,0.6);border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);}
 .nav-logo-name{font-family:'Cinzel',serif;font-size:0.9rem;letter-spacing:0.25em;color:#fff;}
 .nav-logo-name span{color:var(--gold);}
-.nav-links{display:flex;gap:2rem;list-style:none;align-items:center;}
+.nav-links{display:flex;gap:1.15rem;list-style:none;align-items:center;}
 .nav-links a{color:rgba(255,255,255,0.7);text-decoration:none;font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;transition:color 0.3s;}
 .nav-links a:hover{color:var(--gold);}
 .nav-back{border:1px solid rgba(201,168,76,0.4);color:var(--gold)!important;padding:0.4rem 1.1rem;}
+.breadcrumb{max-width:1100px;margin:0 auto;padding:1.2rem 2rem;font-size:.67rem;color:#777}.breadcrumb a{color:var(--gold-d);text-decoration:none}.breadcrumb span{margin:0 .55rem;color:#aaa}
+.related-links{background:#f1ede4;padding:3rem 2rem}.related-inner{max-width:1000px;margin:auto}.related-title{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:300;margin-bottom:1.2rem}.related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}.related-grid a{background:#fff;border:1px solid rgba(201,168,76,.2);padding:1.2rem;color:#5f4b18;text-decoration:none;font-size:.72rem;line-height:1.6}
 #hero{height:100vh;min-height:600px;position:relative;overflow:hidden;display:flex;align-items:flex-end;justify-content:flex-start;padding:5rem;}
 .hero-bg{position:absolute;inset:0;background-size:cover;background-position:center;animation:hzoom 20s ease-in-out infinite alternate;}
 @keyframes hzoom{from{transform:scale(1);}to{transform:scale(1.07);}}
@@ -237,6 +242,7 @@ nav.scrolled{background:rgba(10,10,10,0.97);backdrop-filter:blur(20px);border-bo
 .footer-link:hover{color:var(--gold);}
 .footer-copy{max-width:1000px;margin:2rem auto 0;padding-top:1.5rem;border-top:1px solid rgba(201,168,76,0.08);text-align:center;font-size:0.75rem;color:rgba(255,255,255,0.55);}
 .footer-copy strong{color:var(--gold);font-weight:400;}
+@media(max-width:700px){.related-grid{grid-template-columns:1fr}.breadcrumb{padding:1rem 1.2rem}}
 @media(max-width:600px){.footer-copy{padding-right:70px;}}
 
 
@@ -252,8 +258,11 @@ nav.scrolled{background:rgba(10,10,10,0.97);backdrop-filter:blur(20px);border-bo
   <div class="nav-right">
     <ul class="nav-links">
       <li><a href="/" id="nav-home">Accueil</a></li>
-      <li><a href="/portfolio" id="nav-port">Nos séjours</a></li>
-      <li><a href="/classes-de-neige" id="nav-neige">Classes de neige</a></li>
+      <li><a href="/sejour-casher">Séjours cacher</a></li>
+      <li><a href="/club-cacher">Club cacher</a></li>
+      <li><a href="/#upcoming">Prochains séjours</a></li>
+      <li><a href="/portfolio" id="nav-port">Nos anciens séjours</a></li>
+      <li><a href="/a-propos">À propos</a></li>
     </ul>
     <div class="lang-select">
       <select id="langSelect" onchange="setLang(this.value)">
@@ -270,8 +279,11 @@ nav.scrolled{background:rgba(10,10,10,0.97);backdrop-filter:blur(20px);border-bo
 <div class="mobile-menu" id="mobileMenu">
   <button class="mobile-close" onclick="toggleMenu()">✕</button>
   <a href="/" onclick="toggleMenu()">Accueil</a>
-  <a href="/portfolio" onclick="toggleMenu()">Nos séjours</a>
-  <a href="/classes-de-neige" onclick="toggleMenu()">Classes de neige</a>
+  <a href="/sejour-casher" onclick="toggleMenu()">Séjours cacher</a>
+  <a href="/club-cacher" onclick="toggleMenu()">Club cacher</a>
+  <a href="/#upcoming" onclick="toggleMenu()">Prochains séjours</a>
+  <a href="/portfolio" onclick="toggleMenu()">Nos anciens séjours</a>
+  <a href="/a-propos" onclick="toggleMenu()">À propos</a>
 </div>
 
 <section id="hero">
@@ -284,10 +296,12 @@ nav.scrolled{background:rgba(10,10,10,0.97);backdrop-filter:blur(20px);border-bo
     <div class="hero-dates" data-fr="Du 20 avril au 2 mai 2027 · Grèce" data-en="April 20 to May 2, 2027 · Greece">Du 20 avril au 2 mai 2027 · Grèce</div>
     <div class="hero-stars">★★★★★</div>
     <div class="hero-btns">
-      <a href="/portfolio" class="btn-outline-w" id="sj-back">← Retour aux séjours</a>
+      <a href="/sejour-casher" class="btn-outline-w" id="sj-back">← Tous les séjours cacher</a>
     </div>
   </div>
 </section>
+
+<div class="breadcrumb" aria-label="Fil d'Ariane"><a href="/">Accueil</a><span>›</span><a href="/sejour-casher">Séjours cacher</a><span>›</span>Pessa'h Athènes 2027</div>
 
 <div class="status-bar status-open-bar">
   <div class="status-dot dot-archived"></div>
@@ -365,8 +379,9 @@ nav.scrolled{background:rgba(10,10,10,0.97);backdrop-filter:blur(20px);border-bo
       <div class="info-card">
         <div class="info-card-label" id="sj-kashrout-label">Kashrout</div>
         <div class="info-card-title" data-fr="Pessa'h en toute sérénité" data-en="Passover with peace of mind">Pessa'h en toute sérénité</div>
+        <img src="logo-cremisi.jpg" alt="Logo de la cacherout du Rav Ephraim Cremisi" style="display:block;max-width:120px;height:auto;margin:1rem 0;">
         <ul class="info-list">
-          <li><div class="fdot"></div><span data-fr="Séjour placé sous la supervision d'une kacherout reconnue" data-en="Stay under the supervision of a recognised kashrut authority">Séjour placé sous la supervision d'une kacherout reconnue</span></li>
+          <li><div class="fdot"></div><span data-fr="Sous la supervision du Rav Ephraim Cremisi" data-en="Under the supervision of Rabbi Ephraim Cremisi">Sous la supervision du Rav Ephraim Cremisi</span></li>
           <li><div class="fdot"></div><span data-fr="Présence exceptionnelle du Rav David Ishay" data-en="Exceptional presence of Rabbi David Ishay">Présence exceptionnelle du Rav David Ishay</span></li>
           <li><div class="fdot"></div><span data-fr="Séder privatif dans un cadre exceptionnel" data-en="Private Seder in an exceptional setting">Séder privatif dans un cadre exceptionnel</span></li>
         </ul>
@@ -520,6 +535,8 @@ nav.scrolled{background:rgba(10,10,10,0.97);backdrop-filter:blur(20px);border-bo
   </div>
 </div>
 
+<section class="related-links" aria-labelledby="related-title"><div class="related-inner"><h2 class="related-title" id="related-title">Continuez votre recherche</h2><div class="related-grid"><a href="/sejour-casher">Comprendre nos séjours cacher en famille →</a><a href="/conseils/pessah-grece-enfants/">Préparer Pessa'h en Grèce avec des enfants →</a><a href="/sejour-2-alpes-2027/">Découvrir le séjour ski casher aux 2 Alpes 2027 →</a></div></div></section>
+
 <div id="footer">
   <div class="footer-inner">
     <div>
@@ -544,7 +561,9 @@ nav.scrolled{background:rgba(10,10,10,0.97);backdrop-filter:blur(20px);border-bo
     <div>
       <div class="footer-col-title">Navigation</div>
       <a href="/" class="footer-link">Accueil</a>
-      <a href="/portfolio" class="footer-link">Tous les séjours</a>
+      <a href="/sejour-casher" class="footer-link">Séjours cacher</a>
+      <a href="/club-cacher" class="footer-link">Club cacher</a>
+      <a href="/portfolio" class="footer-link">Nos anciens séjours</a>
       <a href="/classes-de-neige" class="footer-link">Classes de neige</a>
       <a href="/mentions-legales" class="footer-link" style="color:rgba(255,255,255,0.85);">Mentions légales</a>
     </div>

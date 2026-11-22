@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="format-detection" content="telephone=no">
-<title>Classe de neige casher et séjour ski en groupe — ODEM EVENT</title>
+<title>Classe de neige casher et séjour ski pour groupes | ODEM EVENT</title>
 <meta name="description" content="Organisez une classe de neige casher ou un séjour ski en groupe avec ODEM EVENT : hébergement, restauration casher, activités et accompagnement en montagne.">
 <meta name="theme-color" content="#C9A84C">
 <meta name="robots" content="index, follow">
@@ -33,7 +33,7 @@ nav.scrolled{background:rgba(10,10,10,0.97);backdrop-filter:blur(20px);border-bo
 .nav-logo-mark{width:38px;height:38px;border:1.5px solid rgba(201,168,76,0.6);border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);}
 .nav-logo-name{font-family:'Cinzel',serif;font-size:0.9rem;letter-spacing:0.25em;color:#fff;}
 .nav-logo-name span{color:var(--gold);}
-.nav-links{display:flex;gap:2rem;list-style:none;align-items:center;}
+.nav-links{display:flex;gap:1.15rem;list-style:none;align-items:center;}
 .nav-links a{color:rgba(255,255,255,0.7);text-decoration:none;font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;transition:color 0.3s;}
 .nav-links a:hover,.nav-links a.active{color:var(--gold);}
 .nav-cta{border:1px solid var(--gold);color:var(--gold)!important;padding:0.45rem 1.2rem;}
@@ -183,8 +183,11 @@ nav.scrolled{background:rgba(10,10,10,0.97);backdrop-filter:blur(20px);border-bo
   <div class="nav-right">
     <ul class="nav-links">
       <li><a href="/" id="nav-home">Accueil</a></li>
-      <li><a href="/portfolio" id="nav-port">Nos séjours</a></li>
-      <li><a href="/classes-de-neige" class="active" id="nav-neige">Classes de neige</a></li>
+      <li><a href="/sejour-casher">Séjours cacher</a></li>
+      <li><a href="/club-cacher">Club cacher</a></li>
+      <li><a href="/#upcoming">Prochains séjours</a></li>
+      <li><a href="/portfolio" id="nav-port">Nos anciens séjours</a></li>
+      <li><a href="/a-propos">À propos</a></li>
       <li><a href="#devis" class="nav-cta" id="nav-cta">Demander un devis</a></li>
     </ul>
     <div class="lang-select">
@@ -200,9 +203,11 @@ nav.scrolled{background:rgba(10,10,10,0.97);backdrop-filter:blur(20px);border-bo
 <div class="mobile-menu" id="mobileMenu">
   <button class="mobile-close" onclick="toggleMenu()">✕</button>
   <a href="/" onclick="toggleMenu()">Accueil</a>
-  <a href="/portfolio" onclick="toggleMenu()">Nos séjours</a>
-  <a href="/classes-de-neige" onclick="toggleMenu()">Classes de neige</a>
-  <a href="/#avis" onclick="toggleMenu()">Avis</a>
+  <a href="/sejour-casher" onclick="toggleMenu()">Séjours cacher</a>
+  <a href="/club-cacher" onclick="toggleMenu()">Club cacher</a>
+  <a href="/#upcoming" onclick="toggleMenu()">Prochains séjours</a>
+  <a href="/portfolio" onclick="toggleMenu()">Nos anciens séjours</a>
+  <a href="/a-propos" onclick="toggleMenu()">À propos</a>
   <a href="#devis" onclick="toggleMenu()">Demander un devis</a>
   <select onchange="setLang(this.value);toggleMenu();" style="margin-top:1rem;background:#222;border:1px solid rgba(201,168,76,0.4);color:#fff;padding:0.5rem 1rem;font-size:0.7rem;font-family:'Montserrat',sans-serif;cursor:pointer;outline:none;">
     <option value="fr">🇫🇷 Français</option>
@@ -216,7 +221,7 @@ nav.scrolled{background:rgba(10,10,10,0.97);backdrop-filter:blur(20px);border-bo
   <div class="hero-ov"></div>
   <div class="hero-content">
     <div class="hero-label">Groupes & écoles · <span id="hl-label">Classes de Neige</span></div>
-    <h1 class="hero-title" id="ht">Classes <em>de neige</em></h1>
+    <h1 class="hero-title" id="ht">Classes de neige <em>casher</em><br>pour écoles et groupes</h1>
     <p class="hero-sub">Des séjours sur mesure pour vos écoles et groupes communautaires dans les plus belles stations des Alpes.</p>
     <a href="#devis" class="btn-gold">Demander un devis gratuit</a>
   </div>
@@ -239,12 +244,12 @@ nav.scrolled{background:rgba(10,10,10,0.97);backdrop-filter:blur(20px);border-bo
       <div class="feat-card reveal d2">
         <div class="feat-num">02</div>
         <div class="feat-title">Cuisine casher sur place</div>
-        <p class="feat-desc">Tous nos séjours sont organisés avec une cuisine 100% casher, sous la supervision de nos rabbins partenaires. Vos enfants mangent bien et selon les règles de notre communauté.</p>
+        <p class="feat-desc">Tous nos séjours sont organisés avec une cuisine casher sur place, adaptée aux besoins de chaque école ou groupe. Vos enfants profitent de repas généreux dans une organisation pensée avec vous.</p>
       </div>
       <div class="feat-card reveal d3">
         <div class="feat-num">03</div>
-        <div class="feat-title">Hébergement 4 étoiles</div>
-        <p class="feat-desc">Nous sélectionnons uniquement des hôtels 4 étoiles dans les meilleures stations des Alpes françaises, pour offrir confort et qualité à chaque enfant.</p>
+        <div class="feat-title">Hébergements adaptés aux groupes</div>
+        <p class="feat-desc">Nous sélectionnons des hébergements confortables et adaptés aux groupes dans les stations des Alpes françaises, selon les besoins et le budget de chaque projet.</p>
       </div>
       <div class="feat-card reveal d1">
         <div class="feat-num">04</div>
@@ -339,7 +344,7 @@ nav.scrolled{background:rgba(10,10,10,0.97);backdrop-filter:blur(20px);border-bo
     <div>
       <div class="footer-brand">ODEM <span>EVENT</span></div>
       <div class="footer-tag-txt">Séjours d'exception</div>
-      <div class="footer-kashrut">✡ Halak Bet Yossef · Sous la surveillance du Rav Ephraim Cremisi</div>
+      <div class="footer-kashrut">Cuisine casher · Organisation adaptée aux écoles et aux groupes</div>
       <div class="footer-contact-item"><div class="fdot"></div><span>07 66 03 63 80</span></div>
       <div class="footer-contact-item"><div class="fdot"></div><span>odemevent@gmail.com</span></div>
     </div>
@@ -436,6 +441,8 @@ const tr={
   fr:{'hl-label':'Classes de Neige','ht':'Classes <em>de neige</em>','nav-home':'Accueil','nav-port':'Nos séjours','nav-neige':'Classes de neige','nav-cta':'Demander un devis'},
   en:{'hl-label':'Snow Classes','ht':'Snow <em>classes</em>','nav-home':'Home','nav-port':'Our trips','nav-neige':'Snow classes','nav-cta':'Request a quote'}
 };
+tr.fr['ht']='Classes de neige <em>casher</em><br>pour écoles et groupes';
+tr.en['ht']='Kosher school snow trips<br><em>for schools and groups</em>';
 function setLang(l){
   if(!tr[l])return;
   lang=l;localStorage.setItem('odemLang',l);

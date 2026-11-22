@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="format-detection" content="telephone=no">
-<title>Séjours casher, Pessa'h et vacances en famille — ODEM EVENT</title>
-<meta name="description" content="Découvrez les séjours casher ODEM EVENT : vacances de Pessa'h en Europe, séjours d'été, ski casher et classes de neige pour toute la famille.">
+<title>Nos anciens séjours cacher | ODEM EVENT</title>
+<meta name="description" content="Découvrez les anciens séjours cacher organisés par ODEM EVENT depuis 2023 : Pessa'h, été, montagne et ski en France et en Europe.">
 <meta name="theme-color" content="#C9A84C">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
@@ -34,7 +34,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;justify-conten
 .nav-logo-mark{width:38px;height:38px;border:1.5px solid rgba(201,168,76,0.6);border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.3);}
 .nav-logo-name{font-family:'Cinzel',serif;font-size:0.9rem;letter-spacing:0.25em;color:#fff;}
 .nav-logo-name span{color:var(--gold);}
-.nav-links{display:flex;gap:2rem;list-style:none;align-items:center;}
+.nav-links{display:flex;gap:1.15rem;list-style:none;align-items:center;}
 .nav-links a{color:rgba(255,255,255,0.7);text-decoration:none;font-size:0.62rem;letter-spacing:0.18em;text-transform:uppercase;transition:color 0.3s;}
 .nav-links a:hover,.nav-links a.active{color:var(--gold);}
 .nav-cta{border:1px solid var(--gold);color:var(--gold)!important;padding:0.45rem 1.2rem;}
@@ -169,10 +169,11 @@ nav{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;justify-conten
   <div class="nav-right">
     <ul class="nav-links">
       <li><a href="/" id="nav-home">Accueil</a></li>
-      <li><a href="/sejour-casher">Séjours casher</a></li>
-      <li><a href="/portfolio" class="active" id="nav-port">Nos séjours</a></li>
-      <li><a href="/classes-de-neige" id="nav-neige">Classes de neige</a></li>
-      <li><a href="/#avis" id="nav-avis">Avis</a></li>
+      <li><a href="/sejour-casher">Séjours cacher</a></li>
+      <li><a href="/club-cacher">Club cacher</a></li>
+      <li><a href="/#upcoming">Prochains séjours</a></li>
+      <li><a href="/portfolio" class="active" id="nav-port">Nos anciens séjours</a></li>
+      <li><a href="/a-propos">À propos</a></li>
       <li><a href="/#contact" class="nav-cta" id="nav-cta">Réserver</a></li>
     </ul>
     <div class="lang-select">
@@ -188,10 +189,11 @@ nav{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;justify-conten
 <div class="mobile-menu" id="mobileMenu">
   <button class="mobile-close" onclick="toggleMenu()">✕</button>
   <a href="/" onclick="toggleMenu()">Accueil</a>
-  <a href="/sejour-casher" onclick="toggleMenu()">Séjours casher</a>
-  <a href="/portfolio" onclick="toggleMenu()">Nos séjours</a>
-  <a href="/classes-de-neige" onclick="toggleMenu()">Classes de neige</a>
-  <a href="/#avis" onclick="toggleMenu()">Avis</a>
+  <a href="/sejour-casher" onclick="toggleMenu()">Séjours cacher</a>
+  <a href="/club-cacher" onclick="toggleMenu()">Club cacher</a>
+  <a href="/#upcoming" onclick="toggleMenu()">Prochains séjours</a>
+  <a href="/portfolio" onclick="toggleMenu()">Nos anciens séjours</a>
+  <a href="/a-propos" onclick="toggleMenu()">À propos</a>
   <a href="/#contact" onclick="toggleMenu()">Réserver</a>
   <select onchange="setLang(this.value);toggleMenu();" style="margin-top:1rem;background:#222;border:1px solid rgba(201,168,76,0.4);color:#fff;padding:0.5rem 1rem;font-size:0.7rem;font-family:'Montserrat',sans-serif;cursor:pointer;outline:none;">
     <option value="fr">🇫🇷 Français</option>
@@ -203,8 +205,8 @@ nav{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;justify-conten
 <div class="port-hero">
   <div class="port-hero-inner">
     <div class="port-hero-label" id="ph-label">ODEM EVENT</div>
-    <h1 class="port-hero-title" id="ph-title">Tous nos <em>séjours</em></h1>
-    <p class="port-hero-sub" id="ph-sub">9 séjours d'exception organisés depuis 2023, entre Méditerranée et Alpes françaises, pour des centaines de familles.</p>
+    <h1 class="port-hero-title" id="ph-title">Nos anciens <em>séjours cacher</em></h1>
+    <p class="port-hero-sub" id="ph-sub">Depuis 2023, ODEM EVENT organise des séjours de Pessa'h, d'été, de montagne et de ski pour les familles. Découvrez les destinations, hôtels et programmes qui témoignent de notre expérience en France et en Europe.</p>
     <div class="filters">
       <button class="filter-btn active" id="fb-all" data-filter="all" onclick="filter('all',this)">Tous</button>
       <button class="filter-btn" id="fb-pessah" data-filter="pessah" onclick="filter('pessah',this)">Pessah</button>
@@ -217,40 +219,6 @@ nav{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;justify-conten
 <!-- PORTFOLIO GRID -->
 <div class="portfolio-section">
   <div class="port-grid">
-
-    <!-- Pessah 2027 Athènes -->
-    <a class="port-card pessah reveal d1" href="sejour-pessah-athenes-2027/" data-type="pessah">
-      <div class="card-img" style="background-image:url('affiches/affiche-pessah-athenes-2027.jpg');background-position:center top;aspect-ratio:2/3;">
-        <div class="card-ov"></div>
-        <div class="card-status"><span class="status-pill s-open">Ouvert</span></div>
-        <div class="card-body">
-          <div class="card-type">Pessah 2027</div>
-          <div class="card-line"></div>
-          <div class="card-dest">Athènes</div>
-          <div class="card-hotel">Isla Brown Corinthia</div>
-          <div class="card-stars">★★★★★</div>
-          <div class="card-dates">20 avril – 2 mai 2027</div>
-          <span class="card-link">Voir le séjour</span>
-        </div>
-      </div>
-    </a>
-
-    <!-- Hiver 2027 Les 2 Alpes -->
-    <a class="port-card hiver reveal d1" href="sejour-2-alpes-2027/" data-type="hiver">
-      <div class="card-img" style="background-image:url('affiches/affiche-2-alpes-2027.jpg');background-position:center top;aspect-ratio:2/3;">
-        <div class="card-ov"></div>
-        <div class="card-status"><span class="status-pill s-open">Ouvert</span></div>
-        <div class="card-body">
-          <div class="card-type">Hiver 2027</div>
-          <div class="card-line"></div>
-          <div class="card-dest">Les 2 Alpes</div>
-          <div class="card-hotel">Hôtel La Brunerie</div>
-          <div class="card-stars">Piscine & Spa</div>
-          <div class="card-dates">21 – 28 février 2027</div>
-          <span class="card-link">Voir le séjour</span>
-        </div>
-      </div>
-    </a>
 
     <!-- Pessah 2026 Crète -->
     <a class="port-card pessah reveal d2" href="/sejour-crete-2026" data-type="pessah">
@@ -469,8 +437,12 @@ const tr={
   fr:{'ph-label':'ODEM EVENT','ph-title':'Tous nos <em>séjours</em>','ph-sub':'8 séjours d\'exception organisés depuis 2023, entre Méditerranée et Alpes françaises, pour des centaines de familles.','fb-all':'Tous','fb-pessah':'Pessah','fb-ete':'Été','fb-hiver':'Hiver','nav-home':'Accueil','nav-port':'Nos séjours','nav-neige':'Classes de neige','nav-avis':'Avis','nav-cta':'Réserver'},
   en:{'ph-label':'ODEM EVENT','ph-title':'All our <em>trips</em>','ph-sub':'8 exceptional trips organised since 2023, between the Mediterranean and the French Alps, for hundreds of families.','fb-all':'All','fb-pessah':'Passover','fb-ete':'Summer','fb-hiver':'Winter','nav-home':'Home','nav-port':'Our trips','nav-neige':'Snow classes','nav-avis':'Reviews','nav-cta':'Book'}
 };
-tr.fr['ph-sub']='9 séjours d\'exception organisés depuis 2023, entre Méditerranée et Alpes françaises, pour des centaines de familles.';
-tr.en['ph-sub']='9 exceptional trips organised since 2023, between the Mediterranean and the French Alps, for hundreds of families.';
+tr.fr['ph-title']='Nos anciens <em>séjours cacher</em>';
+tr.fr['ph-sub']='Depuis 2023, ODEM EVENT organise des séjours de Pessa\'h, d\'été, de montagne et de ski pour les familles. Découvrez les destinations, hôtels et programmes qui témoignent de notre expérience en France et en Europe.';
+tr.fr['nav-port']='Nos anciens séjours';
+tr.en['ph-title']='Our previous <em>kosher trips</em>';
+tr.en['ph-sub']='Since 2023, ODEM EVENT has organised Passover, summer, mountain and ski trips for families. Discover the destinations, hotels and programmes that demonstrate our experience in France and across Europe.';
+tr.en['nav-port']='Previous trips';
 function setLang(l){
   if(!tr[l])return;
   lang=l;localStorage.setItem('odemLang',l);
