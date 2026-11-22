@@ -12,7 +12,8 @@ https://www.odemevent.com/* https://odemevent.fr/:splat 301!
 /mentions-legales.html /mentions-legales 301!
 /politique-confidentialite.html /politique-confidentialite 301!
 /sejour-casher.html /sejour-casher 301!
-/club-cacher.html /club-cacher 301!
+/club-cacher.html /sejour-casher 301!
+/club-cacher /sejour-casher 301!
 /a-propos.html /a-propos 301!
 /conseils.html /conseils/ 301!
 /sejour-cacher /sejour-casher 301!
