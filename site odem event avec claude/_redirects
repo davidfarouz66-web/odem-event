@@ -5,11 +5,6 @@ https://www.odemevent.fr/* https://odemevent.fr/:splat 301!
 https://odemevent.com/* https://odemevent.fr/:splat 301!
 https://www.odemevent.com/* https://odemevent.fr/:splat 301!
 
-# Les filtres du portfolio ne doivent pas creer de pages Google distinctes.
-/portfolio type=pessah /portfolio 301!
-/portfolio type=ete /portfolio 301!
-/portfolio type=hiver /portfolio 301!
-
 # Une seule URL indexable par page : HTTPS, sans www et sans extension .html.
 /index.html / 301!
 /portfolio.html /portfolio 301!
